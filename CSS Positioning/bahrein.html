@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .pozadina {
+        position: relative;
+        width: 400px;
+        height: 300px;
+        background-color: #000000;
+      }
+      .absolute {
+        position: absolute;
+        top: 50px;
+        left: 100px;
+        width: 200px;
+        height: 200px;
+        background-color: #ffffff;
+        border-radius: 20px;
+      }
+      .oko {
+        position: absolute;
+        top: 80px;
+        left: 230px;
+        width: 25px;
+        height: 50px;
+        background-color: #000000;
+        border-radius: 50%;
+      }
+      .trokut {
+        position: absolute;
+        top: 50px;
+        left: 100px;
+        width: 0;
+        height: 0;
+        clip-path: polygon{
+        (50% 0%, 0% 100%, 100% 100%);
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div class="pozadina">
+      <div class="absolute"></div>
+      <div class="oko"></div>
+      <div class="trokut"></div>
+  </body>
+</html>
